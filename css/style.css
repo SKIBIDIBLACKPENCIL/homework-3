@@ -137,6 +137,115 @@ main {
     line-height: 1.85;
 }
 
+.newsletter {
+    width: 100%;
+    height: 250px;
+    background: #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.newsletter h2 {
+    margin: 0 0 58px;
+    color: #333;
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.newsletter-form {
+    width: 400px;
+    display: flex;
+    border-bottom: 1px solid #626262;
+}
+
+.newsletter-form input {
+    width: 100%;
+    height: 38px;
+    padding: 0 4px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #626262;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 13px;
+}
+
+.newsletter-form button {
+    width: 38px;
+    border: 0;
+    background: transparent;
+    color: #626262;
+    cursor: pointer;
+    font-family: Georgia, serif;
+}
+
+.footer-post-grid {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    row-gap: 0;
+}
+
+.load-more {
+    display: block;
+    width: 150px;
+    height: 50px;
+    margin: -32px auto 72px;
+    border: 1px solid #626262;
+    background: #fff;
+    color: #626262;
+    font-family: "Ubuntu", Arial, sans-serif;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.site-footer {
+    height: 100px;
+    background: #f0f0f0;
+}
+
+.footer-inner {
+    width: 84%;
+    max-width: 840px;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+}
+
+.footer-links,
+.social-links {
+    display: flex;
+    align-items: center;
+}
+
+.footer-links {
+    gap: 24px;
+}
+
+.social-links {
+    gap: 14px;
+}
+
+.footer-inner a {
+    color: #626262;
+    text-decoration: none;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
 @media (max-width: 700px) {
     .site-header {
         height: auto;
@@ -173,5 +282,30 @@ main {
 
     .post-card img {
         height: 46vw;
+    }
+
+    .newsletter {
+        height: 220px;
+    }
+
+    .newsletter h2 {
+        font-size: 23px;
+    }
+
+    .newsletter-form {
+        width: 70%;
+    }
+
+    .footer-post-grid {
+        padding-top: 55px;
+    }
+
+    .site-footer {
+        height: auto;
+        min-height: 100px;
+    }
+
+    .footer-inner {
+        gap: 20px;
     }
 }
